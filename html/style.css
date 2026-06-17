@@ -1,0 +1,15 @@
+figure{
+    border: thin silver solid;
+    display: flex;
+    flex-flow: column;
+    padding: 5px;
+    max-width: 520px;
+    margin: auto;
+}
+figcaption{
+    text-align: center;
+    font-style: italic;
+    background-color: silver;
+    color: rgb(16, 17, 18);
+    padding: 2px;
+}

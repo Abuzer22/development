@@ -1,0 +1,63 @@
+#main{
+    display: flex;
+    gap: 1rem;
+    height: 100%;
+    width: 100%;
+}
+#head{
+    text-align: center;
+    font-size: 2rem;
+    color: rgba(42, 42, 42, 0.34);
+    font-weight: lighter;
+}
+#head:hover{
+    text-shadow: 0.2rem 0.2rem 0.5rem teal;
+
+}
+
+#img1{
+    height: 40rem;
+    border-radius: 1rem;
+    opacity: 0.7;
+}
+#img2{
+    height: 700px;
+    opacity: 0.1;
+    border-radius: 1rem;
+    
+    
+}
+#img1:hover{
+    box-shadow: 1rem 1rem 1rem teal;
+}
+
+#content{
+    border-radius: 1rem;
+    border: 2px solid black;
+    text-align: justify;
+    padding: 1rem;
+    font-size: 130%;
+    color: rgba(108, 237, 231, 0.534);
+    resize: both;
+    overflow: scroll;
+    height: 38rem;
+}
+#content:hover{
+    text-shadow: 2px 2px 2px rgba(10, 171, 171, 0.425);
+    box-shadow: 1rem 1rem 1rem teal;
+}
+#bgvdo{
+    min-width: 100%;
+    min-height: 100%;
+    right: 0;
+    bottom: 0;
+    object-fit: cover;
+    z-index: -1;
+    position: fixed;
+
+}
+/* WebKit (Chrome, Safari, Edge) */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #121212; } /* Your dark bg */
+::-webkit-scrollbar-thumb { background: #333333; border-radius: 10px; } /* Your accent */
+::-webkit-scrollbar-thumb:hover { background: #555555; }

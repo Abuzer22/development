@@ -1,0 +1,54 @@
+/* hgroup{
+    text-align: right;
+    padding-right: 16px;
+    border-right: 10px solid #00c8d7;
+}
+hgroup h2{
+    margin-bottom: 0px;
+}
+hgroup p{
+    font-weight: bold;
+    text-decoration: dotted;
+}
+p{
+    text-align: right;
+} */
+
+ul{
+    list-style-type:  none;
+    display: flex;
+    gap: 1em;
+}
+p{
+    margin-left: 2em;
+}
+
+/* Child -  Matches an element that is a direct child of another --- li>a{} */
+li>a{
+    
+    color: black;
+    text-decoration: none;
+    list-style-type: armenian;
+    display: flex;
+}
+/* Descendant - Matches an element that is a descendent of another specified element (not just adirect child of that element) --- p a {} */
+p a{
+    color: brown;
+    text-decoration: none;
+    gap: 1em;
+    margin-right: 1em; 
+    margin-bottom: 1em 
+}
+/* Adjacent Sibling -  Matches an element that is the next sibling of another ----  p+a{} */
+p+a{
+    color: brown;
+    text-decoration: none;
+    gap: 1em;
+    margin-right: 1em; 
+    margin-bottom: 1em 
+}
+/* General Sibling - Matches an element that is a sibling of another, although it does not have to be the directly preceding element -- h1~p {} */
+h3~p{
+    color: blue;
+}
+

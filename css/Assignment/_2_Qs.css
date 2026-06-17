@@ -1,0 +1,131 @@
+#header{
+    
+    border-radius: 10px;
+    background-color: rgb(210, 196, 244);
+    display: flex;
+    justify-content: space-between;
+    padding-right: 2%;
+    /* padding: 0 20px; */
+    /* box-sizing: border-box; */
+}
+
+.link{
+    text-decoration: none;
+    margin: 10px;
+    font-size: 1.2rem;
+    padding: 0 0 0 4rem;
+    color: blue;
+
+}
+nav{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.a1{
+    display: inline-block;
+    border: 2px solid black;
+    border-radius: 4px;
+    margin-top: 1.2rem;
+    margin-left: 1rem;
+    padding: 0.4rem 1.5rem 0.4rem 1.5rem;
+    text-align: center;
+    font-size: 1.3rem;
+    background-color: rgba(222, 208, 240, 0.321);
+    text-decoration: none;
+}
+#img{
+    border-radius: 5px;
+    /* margin: 3px; */
+    width: 7%;
+    
+}
+
+#side-bar{
+    width: 20%;
+    background-color: rgb(172, 149, 247);
+    border-radius: 10px;
+    /* border: 3px solid black; */
+    display: inline-block;
+    text-align:justify;
+    font-size: 1.2rem;
+    padding: 3rem;
+    padding-top: 0.5rem;
+}
+#content{
+    width: 80%;
+    background-color:rgb(190, 190, 229);
+    /* border: 3px solid black; */
+    border-radius: 10px;
+    text-align: center;
+    font-size: 25px;
+    padding-left: 3rem ;
+    padding-right: 3rem ;
+    padding-bottom: 2rem;
+    /* padding-top: 1.3rem; */
+}
+#content p{
+    font-weight: bold;
+}
+#main{
+    display: flex;
+    gap: 10px;
+}
+.post{
+    margin: 8px;
+    /* border: 2px solid black; */
+    border-radius: 8px;
+    background-color: rgb(124, 131, 233);
+    text-align: justify;
+    font-size: 1.1rem;
+    list-style-type: none;
+    padding-top: 0.1rem;
+    padding-left: 35%;
+    box-sizing: border-box;
+    padding-bottom: 1rem;
+    
+}
+#footer{
+    border-radius: 10px;
+    background-color: rgb(163, 103, 252);
+    text-align: center;
+    margin-top: 1rem ;
+    padding: 1rem;
+}
+#signin{
+    border: 3px solid black;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    height: 350px;
+    width: 300px;
+    position: relative; /* or absolute, fixed, sticky */
+    top: 200px;
+    left: 500px;
+    /* background-color: linear-gradient(to bottom, blue 50%, white 50%);
+     */
+    background: linear-gradient( blue , white );
+
+}
+#passw{
+    border: 3px solid black;
+    border-radius: 10px;
+    align-items: center;
+    text-align: center;
+    height: 200px;
+    width: 350px;
+    position: relative; /* or absolute, fixed, sticky */
+    top: 200px;
+    left: 500px;
+    /* background-color: linear-gradient(to bottom, blue 50%, white 50%);
+     */
+    background: linear-gradient( blue , white );
+}
+.head{
+    padding: 1rem;
+    padding-left: 0rem;
+    font-weight: bold;
+}
+#nav{
+    width: 50rem;
+}

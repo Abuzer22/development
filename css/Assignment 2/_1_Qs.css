@@ -1,0 +1,151 @@
+*{
+        font-family: "Croissant One", serif;
+}
+#nav{
+
+    font-family: "Croissant One", serif;
+    font-weight: 400;
+    background-color: black;
+    color: white;
+    display: flex;
+    border-radius: 1rem;
+}
+#heading{
+    font-family: "Croissant One", serif;
+    font-weight: 400;
+    margin-left: 1rem;
+    font-size: 1rem;
+
+}
+.link{
+    text-decoration: none;
+    color:whitesmoke;
+    margin-top: 1.8rem;
+    font-size: 1.5rem;
+    margin-left: 6rem;
+    margin-top: 2rem;
+    
+}
+.link:hover{
+    color: rgb(233, 233, 12);
+    text-decoration: underline;
+}
+#main{
+
+    font-family: "Croissant One", serif;
+    font-weight: 400;
+    background-image: url(food2.jpg);
+    border: 3px solid rgb(83, 79, 79);
+    border-radius: 1rem;
+    color: whitesmoke;
+    /* padding-right: 3rem; */
+    /* padding-top: 1rem;     */
+    text-align:right;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* width: 80rem; */
+    height: 30rem;
+    padding-right: 10rem;
+    padding-top: 5rem;
+    /* padding-bottom: 5rem; */
+    font-size: 2rem;
+    margin-top: 1rem;
+}
+#rblog{
+        font-family: "Croissant One", serif;
+    font-weight: 400;
+    padding: 1rem 2rem;
+    margin-top:7rem ;
+    margin-right: 14rem;
+    background-color: #ffff00;
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 1rem; /* Equal rounding on all corners */
+    cursor: pointer;
+    font-size: 16px;
+}
+.card{
+        font-family: "Croissant One", serif;
+    font-weight: 400;
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    /* margin: 1rem 15rem; */
+    padding: 1rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 1rem;
+    background-color: #fff;
+}
+.card:hover{
+    box-shadow: 0.2rem 0.2rem 0.2rem #ffff00;
+}
+.card div img{
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 200px;
+    width: 350px;
+    object-fit: cover;
+}
+
+.card >div>div.btn a {
+   color: black;
+   background-color:#ffff00;
+   border-radius: 2rem ;
+   text-decoration: none;
+   padding: 0.4rem;
+   
+}
+.card >div>div.btn{
+    margin-top: 5rem;
+    padding: 1rem;
+    
+}
+#footer{
+    display: flex;
+    justify-content: space-around;
+    text-decoration: none;
+}
+footer a{
+    text-decoration: none;
+    color: whitesmoke;
+    
+}
+footer li{
+    list-style-type: none;
+    font-weight: 100;
+}
+footer{
+    background-color: black;
+    color: whitesmoke;
+    margin-top: 1rem;
+    
+}
+footer p {
+    margin-left: 30rem;
+    font-weight: 100;
+}
+#simple h3{
+    margin-left: 2rem;
+}
+#imgs img{
+    width: 85rem;
+    border: 3px solid black;
+    border-radius: 5rem;
+    margin-left: 3rem;
+}
+#about1{
+    margin-left: 3rem;
+    color: whitesmoke;
+}
+#body{
+    background-color: black;
+}
+#para{
+    width: 60rem;
+    color: whitesmoke;
+    border: 2px solid whitesmoke;
+    border-radius: 5rem;
+    padding: 3rem;
+    margin-left: 8rem;
+}
+

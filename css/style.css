@@ -1,0 +1,39 @@
+header{
+    background-color: aquamarine;
+    font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman';
+    color: rgb(177, 69, 39);
+
+}
+section{
+    background-color: rgb(140, 186, 171);
+    font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman';
+    color: rgb(0, 0, 0)
+}
+footer{
+    background-color: rgb(3, 113, 77);
+    font-family :Cambria, Cochin, Georgia, Times, 'Times New Roman';
+    color: rgb(249, 247, 246)
+}
+/* #head{ */
+
+.form{
+    font-style: italic;
+}
+#name{
+    color: blue;
+}
+body{
+    background: linear-gradient(135deg,#667eea,#764ba2);
+    font: 500;
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+ul>li>a{
+    color: rgb(211, 16, 16);
+}
+p+a {
+    font-size: 20px;
+}

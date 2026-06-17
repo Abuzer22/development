@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .optional {
+            font-weight: 300; /* Makes text lighter than normal (400) */
+            color: #666;      /* Optional: adds a gray color for contrast */
+            font-size: 0.7em; /* Optional: slightly smaller text */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="./index.html">Back</a>
+        <h1 id="head">Header</h1>
+        <p>This is my header of contact.html</p>
+        <nav>
+            <h4>This is Nav</h4>
+            <p>This is my nav</p>
+        </nav>
+    </header>
+    <section>
+<form action="/resume.html " method="get">
+        <h3>Customer's Infomation </h3>
+        <label for="name" class="form " >Name <span class="optional">(optional)</span> :</label>
+        <input type="text" id="name" placeholder="Enter your Name " >
+        <br>
+        <label for="adress" class="form ">Address : </label>
+        <input  value="Integral Universty" type="text" id="name" placeholder="Enter your Adress " >
+        <br>
+        <label for="gender" class="form ">Gender :</label>
+        <select name="gender" id="gender" placeholder="Select Gender" required >
+            <option value="" disabled selected hidden>Select an option</option>
+            <option value="male">male</option>
+            <option value="female">female</option>
+            <option value="other">Other</option>
+        </select>
+        <br>
+        <label for="language" class="form ">Language Known :</label>
+        <select name="language" id="language" >
+            <option value="" default>Select</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JS">JS</option>
+        </select>
+        <br>
+        <label for="city" class="form ">City :</label> <br>
+        <textarea  placeholder="Enter your city here" name="Address" id="city" rows="5" cols="50"></textarea> <br> 
+        <!-- <input type="text" id="name" placeholder="Enter your city "> <br> <br> -->
+
+        <!-- <legend>Are you above 18</legend> -->
+        <label >Above 18+</label>
+        <input type="radio" id="eligible" value="yes" name="eligible"> 
+        <label for="eligible"> Yes </label>
+
+        <input type="radio" id="eligible" value="No" name="eligible"> 
+        <label for="eligible"> No </label>
+        <br>
+        <label > Gender</label>
+        <input type="radio" name="gender" id="male" value="male">
+        <label for="male">Male</label>
+        
+        <input type="radio" name="gender" id="Female" value="male">
+        <label for="Female">Female</label>
+        <br>
+
+        <label >City : </label>
+        <input type="checkbox" name="city" id="Lucknow" value="Lucknow">
+        <label for="Lucknow"> Lucknow</label>
+        
+        <input type="checkbox" name="city" id="city" value="Patna">
+        <label for="city"> Patna</label>
+
+        <input type="checkbox" name="city" id="city" value="Mumbai">
+        <label for="city"> Mumbai </label>
+        <br>
+        <label >Skills : </label>
+        <input type="checkbox" name="Skills" id="html" value="html">
+        <label for="html">HTML</label>
+        
+        <input type="checkbox" name="Skills" id="html" value="CSS">
+        <label for="html">CSS</label>
+
+        <input type="checkbox" name="Skills" id="html" value="JS">
+        <label for="html">JS</label>
+
+
+        <br>
+        <label >City : </label>
+        <select name="city" id="city">
+            <option value="Mumbai">Mumbai</option>
+            <option value="Lucknow">Lucknow</option>
+            <option value="delhi"> Delhi</option>
+        </select>
+
+        <input type="submit" name="" id="" value="send">
+
+        <br>
+
+        <button type="submit"> Submit</button>
+        <button type="reset"> Clear</button>
+    </form>
+    </section>
+    <footer>
+        <h4>This is my footer of contact.html</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa deleniti numquam minima ratione officia id inventore necessitatibus praesentium blanditiis ut ad, illum magnam fuga aliquam!</p>
+    </footer>
+</body>
+</html>
